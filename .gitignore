@@ -1,4 +1,14 @@
-# Byte-compiled / optimized / DLL files
+# Virtual environments
+myenv/
+venv/
+.venv/
+env/
+.env
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
 __pycache__/
 *.py[codz]
 *$py.class
